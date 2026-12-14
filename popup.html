@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Fiche source</title>
+  <style>
+    body { font-family: system-ui, sans-serif; font-size: 14px; width: 320px; margin: 12px; }
+    .champ { margin: 0 0 10px; }
+    .etiquette { display: block; font-size: 12px; color: #555; margin-bottom: 2px; }
+    .valeur { display: block; overflow-wrap: anywhere; }
+    #message { color: #8a3b00; margin: 10px 0 0; }
+  </style>
+</head>
+<body>
+  <p class="champ">
+    <span class="etiquette">Titre</span>
+    <span class="valeur" id="titre">Chargement…</span>
+  </p>
+  <p class="champ">
+    <span class="etiquette">Domaine</span>
+    <span class="valeur" id="domaine">Chargement…</span>
+  </p>
+  <p id="message"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
