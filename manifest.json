@@ -4,8 +4,18 @@
   "version": "0.1.0",
   "description": "Affiche le titre et le domaine de l'onglet actif. Aucune donnée n'est enregistrée ni envoyée.",
   "permissions": ["activeTab"],
+  "icons": {
+    "16": "icones/icone-16.png",
+    "32": "icones/icone-32.png",
+    "48": "icones/icone-48.png",
+    "128": "icones/icone-128.png"
+  },
   "action": {
     "default_title": "Fiche source",
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icones/icone-16.png",
+      "32": "icones/icone-32.png"
+    }
   }
 }
